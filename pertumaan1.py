@@ -13,8 +13,8 @@ class mahasiswa:
 if __name__ == "__main__":
     print(f"Jumlah Awal: {mahasiswa.jumlah_mahasiswa}")
 
-    m1 = mahasiswa("Alfan", "240403010051", "3,75")
-    m2 = mahasiswa("Josua", "240403010032", "3.45")
+    m1 = mahasiswa("Alfan", "240403010051", 3.75)
+    m2 = mahasiswa("Josua", "240403010032", 3.45)
 
     m1.tampilkan_info()
     m2.tampilkan_info()
