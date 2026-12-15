@@ -20,3 +20,10 @@ class Pegawai:
 if __name__ == "__main__":
     p = Pegawai("Rudi", 4500000)
     print(f"Gaji Awal {p.nama}: Rp{p.gaji:,.0f}")
+
+    p.gaji = 5500000 # Memanggil @gaji.setter secara implisit
+    print(f"Gaji Baru {p.nama}: Rp{p.gaji:,.0f}")
+    try:
+        p.gaji = 2000000 # Validasi gagal
+    except ValueError as e:
+        print(f"[VALIDASI GAGAL] {e}")
